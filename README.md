@@ -3,11 +3,7 @@
        width="100%"
        alt="Hamsa Nandini Reddy Research Portfolio">
 </p>
-<p align="center">
-  <img src="assets/research-banner.png.png"
-       width="100%"
-       alt="Hamsa Nandini Reddy Research Portfolio">
-</p>
+
 
 # Hi, I'm Hamsa Nandini Reddy
 
