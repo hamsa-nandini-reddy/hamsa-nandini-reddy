@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/research-banner.png"
+       width="100%"
+       alt="Hamsa Nandini Reddy - Computational Biology and Cancer Genomics">
+</p>
+
 # Hi, I'm Hamsa Nandini Reddy
 
 ### Biotechnology Undergraduate | Computational Biology | Cancer Genomics | Bioinformatics
