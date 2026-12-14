@@ -1,8 +1,5 @@
 <p align="center">
-  <img src="assets/research-banner.png" width="100%" alt="Hamsa Nandini Reddy Research Portfolio">
-</p>
-<p align="center">
-  <img src="assets/research-banner.png"
+  <img src="assets/research-banner.png.png"
        width="100%"
        alt="Hamsa Nandini Reddy - Computational Biology and Cancer Genomics">
 </p>
